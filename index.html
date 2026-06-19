@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0E0E0E">
+  <title>Soul Barber · Barbería en La Laguna, Tenerife</title>
+  <meta name="description" content="Soul Barber — barbería de referencia en La Laguna (Tenerife) desde 2008. Cortes de precisión, arreglo de barba y afeitado tradicional. Reserva por WhatsApp.">
+
+  <meta property="og:title" content="Soul Barber · Barbería en La Laguna">
+  <meta property="og:description" content="Estilo, precisión y tradición desde 2008.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="keywords" content="barbería La Laguna, barbería Tenerife, corte de pelo La Laguna, arreglo de barba, afeitado tradicional, Soul Barber">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="apple-touch-icon" href="img/logo.png">
+
+  <!-- Datos estructurados (SEO local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Soul Barber",
+    "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+34689259752",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. de los Majuelos, 3",
+      "addressLocality": "La Laguna",
+      "addressRegion": "Santa Cruz de Tenerife",
+      "postalCode": "38107",
+      "addressCountry": "ES"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 28.4443057, "longitude": -16.3100155 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "09:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "13:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "57" },
+    "sameAs": ["https://instagram.com/soulbarber22"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <img src="img/logo.png" alt="Soul Barber" class="preloader__logo">
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__brand" aria-label="Soul Barber inicio">Soul<span>Barber</span></a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Menú principal">
+        <a href="#sobre">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/34689259752?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Soul%20Barber" class="btn btn--gold nav__cta" target="_blank" rel="noopener">Reservar</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg" id="heroBg"></div>
+    <div class="hero__scrim"></div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow" data-reveal>La Laguna · Tenerife</span>
+      <h1 class="hero__title" data-reveal data-delay="1">
+        <span>El arte de</span>
+        <em>la barbería</em>
+      </h1>
+      <p class="hero__lead" data-reveal data-delay="2">Estilo, barba y tradición desde 2008.</p>
+
+      <div class="hero__status" id="statusBadge" data-reveal data-delay="3">
+        <span class="dot"></span><span id="statusText">Comprobando horario…</span>
+      </div>
+
+      <div class="hero__actions" data-reveal data-delay="4">
+        <a href="https://wa.me/34689259752?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Soul%20Barber" class="btn btn--gold btn--lg" target="_blank" rel="noopener">Reservar cita</a>
+        <a href="#servicios" class="btn btn--line btn--lg">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" data-marquee>
+      <span>Corte</span><i>✦</i><span>Barba</span><i>✦</i><span>Afeitado tradicional</span><i>✦</i><span>Degradados</span><i>✦</i><span>Desde 2008</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="section about" id="sobre">
+    <div class="about__media" data-reveal>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80" alt="Interior de Soul Barber">
+      <span class="about__frame" aria-hidden="true"></span>
+    </div>
+
+    <div class="about__text">
+      <p class="eyebrow" data-reveal><span class="num">01</span> Nosotros</p>
+      <h2 data-reveal data-delay="1">Tradición de barbería,<br>actitud moderna</h2>
+      <p class="lead" data-reveal data-delay="2">Desde 2008 cuidamos el estilo de La Laguna. No hacemos cortes en serie: escuchamos, asesoramos y trabajamos cada cabeza y cada barba como merece.</p>
+      <p data-reveal data-delay="3">Técnica clásica, herramientas de primera y un ambiente en el que apetece quedarse. Eso es lo que nos ha valido la confianza de cientos de clientes que vuelven.</p>
+
+      <div class="stats" data-reveal data-delay="3">
+        <div class="stat"><strong class="count" data-target="17">0</strong><span>Años</span></div>
+        <div class="stat"><strong class="count" data-target="57" data-suffix="+">0</strong><span>Reseñas 5★</span></div>
+        <div class="stat"><strong class="count" data-target="10" data-suffix="K+">0</strong><span>Cortes/año</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICIOS (carta) ============ -->
+  <section class="section section--alt" id="servicios">
+    <div class="head">
+      <p class="eyebrow" data-reveal><span class="num">02</span> La carta</p>
+      <h2 data-reveal data-delay="1">Servicios &amp; precios</h2>
+      <p class="head__sub" data-reveal data-delay="2">Sin prisas, con criterio. Precios orientativos.</p>
+    </div>
+
+    <div class="menu">
+      <article class="srv" data-reveal>
+        <div class="srv__head"><h3>Corte clásico</h3><span class="srv__price">12€</span></div>
+        <p>Lavado, corte a tijera y máquina, peinado y acabado.</p>
+      </article>
+      <article class="srv srv--feat" data-reveal data-delay="1">
+        <span class="srv__tag">Más pedido</span>
+        <div class="srv__head"><h3>Corte + barba</h3><span class="srv__price">18€</span></div>
+        <p>El combo completo: corte personalizado y barba con toalla caliente.</p>
+      </article>
+      <article class="srv" data-reveal data-delay="2">
+        <div class="srv__head"><h3>Arreglo de barba</h3><span class="srv__price">9€</span></div>
+        <p>Perfilado, recorte, navaja y aceites. Para una barba con forma.</p>
+      </article>
+      <article class="srv" data-reveal>
+        <div class="srv__head"><h3>Afeitado tradicional</h3><span class="srv__price">14€</span></div>
+        <p>Ritual a navaja con toalla caliente y bálsamo. Apurado y relajante.</p>
+      </article>
+      <article class="srv" data-reveal data-delay="1">
+        <div class="srv__head"><h3>Rapado degradado</h3><span class="srv__price">13€</span></div>
+        <p>Fade limpio y definido, a tu gusto: bajo, medio o alto.</p>
+      </article>
+      <article class="srv" data-reveal data-delay="2">
+        <div class="srv__head"><h3>Corte infantil</h3><span class="srv__price">10€</span></div>
+        <p>Para los más pequeños (hasta 12 años). Paciencia y buen rollo.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ GALERÍA ============ -->
+  <section class="section" id="galeria">
+    <div class="head">
+      <p class="eyebrow" data-reveal><span class="num">03</span> Galería</p>
+      <h2 data-reveal data-delay="1">Nuestro trabajo</h2>
+    </div>
+    <div class="gallery">
+      <figure class="gallery__item" data-reveal><img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Corte en proceso"><figcaption>Corte a medida</figcaption></figure>
+      <figure class="gallery__item" data-reveal data-delay="1"><img loading="lazy" src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=80" alt="Barba a navaja"><figcaption>Navaja</figcaption></figure>
+      <figure class="gallery__item" data-reveal data-delay="2"><img loading="lazy" src="https://images.unsplash.com/photo-1503443207922-dff7d543fd0e?auto=format&fit=crop&w=800&q=80" alt="Herramientas"><figcaption>Detalle</figcaption></figure>
+      <figure class="gallery__item" data-reveal><img loading="lazy" src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80" alt="Degradado"><figcaption>Degradado perfecto</figcaption></figure>
+      <figure class="gallery__item" data-reveal data-delay="1"><img loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80" alt="Acabado final"><figcaption>Acabado</figcaption></figure>
+      <figure class="gallery__item" data-reveal data-delay="2"><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" alt="Ambiente del local"><figcaption>El local</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="cta">
+    <div class="cta__bg"></div>
+    <div class="cta__inner">
+      <p class="eyebrow" data-reveal>✦ Tu próxima visita</p>
+      <h2 data-reveal data-delay="1">¿Listo para tu mejor corte?</h2>
+      <p data-reveal data-delay="2">Reserva en segundos por WhatsApp y elige tu hueco.</p>
+      <a href="https://wa.me/34689259752?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Soul%20Barber" class="btn btn--gold btn--lg" data-reveal data-delay="3" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- ============ EQUIPO ============ -->
+  <section class="section section--alt" id="equipo">
+    <div class="head">
+      <p class="eyebrow" data-reveal><span class="num">04</span> El equipo</p>
+      <h2 data-reveal data-delay="1">Manos que marcan la diferencia</h2>
+    </div>
+    <div class="team">
+      <article class="member" data-reveal>
+        <div class="member__photo"><img loading="lazy" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80" alt="Ricky"></div>
+        <div class="member__body"><h3>Ricky</h3><span class="member__role">Maestro barbero · Fundador</span><p>Especialista en clásicos y afeitado a navaja. La precisión hecha persona.</p></div>
+      </article>
+      <article class="member" data-reveal data-delay="1">
+        <div class="member__photo"><img loading="lazy" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Víctor"></div>
+        <div class="member__body"><h3>Víctor</h3><span class="member__role">Barbero · Fades &amp; diseño</span><p>Rey de los degradados y los diseños. Lo moderno con buena base.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ OPINIONES ============ -->
+  <section class="section" id="opiniones">
+    <div class="head">
+      <p class="eyebrow" data-reveal><span class="num">05</span> Opiniones</p>
+      <h2 data-reveal data-delay="1">5,0 <span class="gold">★</span> en Google</h2>
+      <p class="head__sub" data-reveal data-delay="2">Más de 57 reseñas de clientes que vuelven una y otra vez.</p>
+    </div>
+    <div class="reviews">
+      <blockquote class="review" data-reveal>
+        <div class="stars">★★★★★</div>
+        <p>Llevo años cortándome con Ricky y nunca falla. Trato de 10 y un corte impecable cada vez.</p>
+        <cite>— Carlos M.</cite>
+      </blockquote>
+      <blockquote class="review" data-reveal data-delay="1">
+        <div class="stars">★★★★★</div>
+        <p>Víctor me hizo el mejor degradado de mi vida. Ambiente top y se nota que les gusta lo que hacen.</p>
+        <cite>— Airam D.</cite>
+      </blockquote>
+      <blockquote class="review" data-reveal data-delay="2">
+        <div class="stars">★★★★★</div>
+        <p>Profesionales y cercanos. El afeitado a navaja con toalla caliente es otro nivel. Recomendable.</p>
+        <cite>— Jonay P.</cite>
+      </blockquote>
+    </div>
+    <div class="head__cta" data-reveal><a href="https://maps.app.goo.gl/oK1iJCvNDnjbYU5x9" class="btn btn--line" target="_blank" rel="noopener">Ver todas en Google</a></div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section section--alt" id="contacto">
+    <div class="head">
+      <p class="eyebrow" data-reveal><span class="num">06</span> Visítanos</p>
+      <h2 data-reveal data-delay="1">Contacto y horario</h2>
+    </div>
+    <div class="contact">
+      <div class="contact__info" data-reveal>
+        <div class="info-block">
+          <h3>Dirección</h3>
+          <p>Av. de los Majuelos, 3<br>38107 La Laguna, Santa Cruz de Tenerife</p>
+          <a href="https://maps.app.goo.gl/X4xRXqTbaXvbsVVN8" target="_blank" rel="noopener" class="link-gold">Cómo llegar →</a>
+        </div>
+        <div class="info-block">
+          <h3>Teléfono</h3>
+          <p><a href="tel:+34689259752" class="link-plain">689 25 97 52</a></p>
+        </div>
+        <div class="info-block">
+          <h3>Horario</h3>
+          <ul class="hours" id="hoursList">
+            <li data-day="1"><span>Lunes</span><span>09:00 – 20:00</span></li>
+            <li data-day="2"><span>Martes</span><span>09:00 – 20:00</span></li>
+            <li data-day="3"><span>Miércoles</span><span>09:00 – 20:00</span></li>
+            <li data-day="4"><span>Jueves</span><span>09:00 – 20:00</span></li>
+            <li data-day="5"><span>Viernes</span><span class="closed">Cerrado</span></li>
+            <li data-day="6"><span>Sábado</span><span>09:00 – 13:00</span></li>
+            <li data-day="0"><span>Domingo</span><span class="closed">Cerrado</span></li>
+          </ul>
+        </div>
+        <div class="contact__buttons">
+          <a href="https://wa.me/34689259752?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Soul%20Barber" class="btn btn--gold" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://instagram.com/soulbarber22" class="btn btn--line" target="_blank" rel="noopener">@soulbarber22</a>
+        </div>
+      </div>
+      <div class="contact__map" data-reveal data-delay="1">
+        <iframe title="Ubicación de Soul Barber" src="https://maps.google.com/maps?q=Av.%20de%20los%20Majuelos%203%2038107%20La%20Laguna%20Santa%20Cruz%20de%20Tenerife&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="section ig" id="instagram">
+    <div class="head">
+      <p class="eyebrow" data-reveal>✦ Instagram</p>
+      <h2 data-reveal data-delay="1">@soulbarber22</h2>
+      <p class="head__sub" data-reveal data-delay="2">Síguenos para ver nuestros últimos trabajos.</p>
+    </div>
+    <div class="ig__grid">
+      <a class="ig__item" href="https://instagram.com/soulbarber22" target="_blank" rel="noopener" data-reveal><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=80" alt="Instagram Soul Barber"></a>
+      <a class="ig__item" href="https://instagram.com/soulbarber22" target="_blank" rel="noopener" data-reveal data-delay="1"><img loading="lazy" src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80" alt="Instagram Soul Barber"></a>
+      <a class="ig__item" href="https://instagram.com/soulbarber22" target="_blank" rel="noopener" data-reveal data-delay="2"><img loading="lazy" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Instagram Soul Barber"></a>
+      <a class="ig__item" href="https://instagram.com/soulbarber22" target="_blank" rel="noopener" data-reveal data-delay="3"><img loading="lazy" src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=600&q=80" alt="Instagram Soul Barber"></a>
+    </div>
+    <div class="head__cta" data-reveal><a class="btn btn--line" href="https://instagram.com/soulbarber22" target="_blank" rel="noopener">Seguir en Instagram</a></div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <img src="img/logo.png" alt="Soul Barber" class="footer__logo">
+      <nav class="footer__nav" aria-label="Pie">
+        <a href="#sobre">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <small>© <span id="year"></span> Soul Barber · Av. de los Majuelos, 3 · La Laguna, Tenerife</small>
+      <div class="footer__social">
+        <a href="https://instagram.com/soulbarber22" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/34689259752" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/34689259752?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Soul%20Barber" class="fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 .4C7.4.4.5 7.3.5 15.9c0 2.8.7 5.4 2 7.8L.4 31.6l8.2-2.1c2.3 1.3 4.9 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.4 16 .4zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.9 1.3 1.3-4.7-.3-.5a12.7 12.7 0 0 1-2-6.8C3 8.7 8.8 3 16 3s12.9 5.8 12.9 12.9S23.1 28.7 16 28.7zm7.1-9.6c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.2-1-1.9-2.3-2.2-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.1-.3-.2-.7-.4z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
